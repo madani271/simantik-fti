@@ -1,0 +1,39 @@
+:root { --side: #12355b; --side-w: 240px; }
+body { background: #f4f6f9; }
+.app { display: flex; min-height: 100vh; }
+.content { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.content main { flex: 1; }
+.sidebar { background: var(--side); }
+@media (min-width: 992px) {
+  .sidebar { width: var(--side-w); flex-shrink: 0; position: sticky; top: 0; height: 100vh; display: block; background: var(--side) !important; }
+}
+@media (max-width: 991.98px) { .sidebar.offcanvas-lg { background: var(--side); --bs-offcanvas-width: var(--side-w); } }
+.sidebar .nav-link { color: #cfd9e6; border-radius: .4rem; margin-bottom: .15rem; }
+.sidebar .nav-link:hover, .sidebar .nav-link.active { background: rgba(255,255,255,.14); color: #fff; }
+.card { border: 0; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.stat .value { font-size: 1.9rem; font-weight: 700; }
+.stat { border-left: 4px solid var(--side); }
+.table td, .table th { vertical-align: middle; }
+.table th { white-space: nowrap; }
+.avatar { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; }
+.avatar-lg { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; }
+.navbar .name { max-width: 160px; }
+.chart-box { position: relative; height: 280px; }
+.login-page { min-height: 100vh; display: grid; place-items: center; background: linear-gradient(135deg, #12355b, #2a6f97); padding: 1rem; }
+.login-card { width: 100%; max-width: 400px; }
+dd { white-space: pre-line; }
+.table td:first-child { white-space: nowrap; }
+
+/* Label QR */
+.labels { display: flex; flex-wrap: wrap; gap: 12px; }
+.qr-label { width: 200px; background: #fff; border: 1px dashed #888; border-radius: 6px; padding: 10px; text-align: center; break-inside: avoid; }
+.qr svg { width: 100%; height: auto; }
+@media print {
+  .sidebar, .navbar, footer, .no-print, h1, .alert { display: none !important; }
+  body { background: #fff; }
+  .content main { padding: 0 !important; }
+}
+
+/* Kartu dashboard yang bisa diklik */
+.stat-link { text-decoration: none; color: inherit; transition: transform .15s, box-shadow .15s; }
+.stat-link:hover { transform: translateY(-3px); box-shadow: 0 6px 16px rgba(0,0,0,.12); }

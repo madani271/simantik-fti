@@ -1,0 +1,5 @@
+# Hanya gambar yang boleh diakses; skrip tidak boleh dijalankan.
+Require all denied
+<FilesMatch "\.(jpe?g|png|webp)$">
+    Require all granted
+</FilesMatch>

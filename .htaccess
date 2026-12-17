@@ -1,0 +1,7 @@
+Options -Indexes
+DirectoryIndex index.php
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule (^|/)(config|includes|database|docs|\.vscode)(/|$) - [F,NC]
+RewriteRule \.(sql|md)$ - [F,NC]
+</IfModule>

@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Jalankan SIMANTIK FTI (PHP server)",
+      "type": "shell",
+      "command": "php -S localhost:8000 router.php",
+      "options": { "cwd": "${workspaceFolder}" },
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}
